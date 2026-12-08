@@ -1,0 +1,20 @@
+{
+  "name": "treverhines_rbf",
+  "package": "treverhines-rbf",
+  "version": "1.0.0",
+  "title": "مكتبة treverhines_rbf — مكتبة rbf للغة APL للغة APL",
+  "description": "مكتبة rbf للغة APL. كلمات عربية للغة APL تلف حزمة rbf.",
+  "entry": "treverhines_rbf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "treverhines-rbf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "treverhines_rbf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-treverhines_rbf"
+}
